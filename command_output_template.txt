@@ -1,0 +1,22 @@
+LINUX COMMAND OUTPUT — FILL WITH YOUR OWN OUTPUT
+
+Username:
+[Paste output of whoami]
+
+Current directory:
+[Paste output of pwd]
+
+Date and time:
+[Paste output of date]
+
+System:
+[Paste output of uname -a]
+
+Disk:
+[Paste relevant output of df -h]
+
+Memory:
+[Paste relevant output of free -h]
+
+Linux distribution:
+[Paste output of cat /etc/os-release]

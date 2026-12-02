@@ -1,0 +1,9 @@
+Add genuine screenshots from your own computer here. The assignment asks for supporting screenshots for all sections. Suggested screenshots:
+1. Linux terminal commands and system profile
+2. Each shell script running successfully
+3. API output from Python and JSON response
+4. Portfolio website open in a browser
+5. Public GitHub repository page
+6. LinkedIn profile page
+
+Do not use fabricated evidence. Keep personal phone numbers, home address, student IDs, and other private details out of screenshots.
